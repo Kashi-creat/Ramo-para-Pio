@@ -6,8 +6,15 @@ export const CONFIG = {
 
   // mensaje de la tarjeta: cada elemento es una línea (el tamaño de letra se ajusta solo para que entre)
   mensaje: [
-    'Acá va el mensaje',
-    'para Pío.',
+    'Pío, fuiste la persona',
+    'más random que me crucé,',
+    'y qué suerte conocerte.',
+    'Eres un cago de risa,',
+    'me ayudaste muchísimo',
+    'y ojalá yo también a ti.',
+    'Vales oro como persona,',
+    'por eso te quiero',
+    'mucho, mucho, mucho.',
   ],
   firma: 'Kashi',
 
@@ -18,8 +25,8 @@ export const CONFIG = {
   final: 'Feliz Navidad, Pío',
 
   // ruta de la foto (por ejemplo 'assets/foto.jpg'); null mientras no esté
-  foto: null,
+  foto: 'assets/foto.jpg',
 
   // ruta de la canción (por ejemplo 'assets/musica.mp3'); null mientras no esté
-  musica: null,
+  musica: 'assets/musica.mp3',
 };
